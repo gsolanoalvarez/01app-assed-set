@@ -27,7 +27,7 @@
       "e": "activo",
       "g": "diverso",
       "l": "https://i.imgur.com/hKYZZ7g.png",
-      "s1": "https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8",
+      "s1": "https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8",
       "c": "Peliculas"
     },
     {
@@ -35,31 +35,7 @@
       "e": "activo",
       "g": "diverso",
       "l": "https://i.imgur.com/dhxytky.png",
-      "s1": "https://live20.bozztv.com/giatv/giatv-wowmovies/wowmovies/chunks.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Invasiva avi",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://i.imgur.com/FzVhtkQ.png",
-      "s1": "https://cdn.cl.scl.edge.01.zplay.cl/Invasiva/tracks-v1a1/mono.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "FMHMOVIES",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://i.imgur.com/4xEmxu1.png",
-      "s1": "ttps://movil.ejeserver.com/live/visiondorada.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "FMHKids",
-      "e": "activo",
-      "g": "accion, aventura, fantasia",
-      "l": "https://i.imgur.com/WVD7u0s.png",
-      "s1": "https://srt.servilive.com/live/gtv-63wlp.m3u8?hls_ctx=g4850050",
+      "s1": "https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/chunks.m3u8",
       "c": "Peliculas"
     },
     {
@@ -68,14 +44,6 @@
       "g": "diverso",
       "l": "https://i.imgur.com/1Syvvh2.png",
       "s1": "https://pistream.ddns.net/hls/stream.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Plus tv",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://www.fabulosaplay.online/logos_canales/1777554788513_logo.png",
-      "s1": "https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
       "c": "Peliculas"
     },
     {
@@ -99,7 +67,7 @@
       "e": "activo",
       "g": "diverso",
       "l": "https://i.imgur.com/rV9KOJD.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-209474/tracks-v1a1/mono.ts.m3u8",
+      "s1": "https://183.giatvcdn.com/giatvplayout7/giatv-209474/tracks-v1a1/mono.ts.m3u8",
       "c": "Peliculas"
     },
     {
@@ -107,7 +75,7 @@
       "e": "activo",
       "g": "diverso",
       "l": "https://i.imgur.com/FhNmd3G.png",
-      "s1": "https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8",
+      "s1": "https://cdn1.cef-technology.com/wow/wow_tv/playlist.m3u8",
       "c": "Peliculas"
     },
     {
@@ -116,14 +84,6 @@
       "g": "aventura, accion",
       "l": "https://i.imgur.com/qGddRW4.png",
       "s1": "https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Paris tv",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://i.imgur.com/UkmTvCz.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8",
       "c": "Peliculas"
     },
     {
@@ -147,7 +107,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://www.gogoplaytv.com/images/boton%202m-u437151-fr.png",
-      "s1": "https://giatv.bozztv.com/giatv/giatv-NEOMIXHD/NEOMIXHD/chunks.m3u8",
+      "s1": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8",
       "c": "Peliculas"
     },
     {
@@ -155,15 +115,7 @@
       "e": "activo",
       "g": "diverso",
       "l": "https://i.imgur.com/DlMDN1L.png",
-      "s1": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Moni tv",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://i.imgur.com/Voehabb.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/monitvhd/chunks.m3u8",
+      "s1": "https://edge.enhdtv.com/nexthd/tracks-v1a1/mono.m3u8",
       "c": "Peliculas"
     },
     {
@@ -172,22 +124,6 @@
       "g": "diverso",
       "l": "https://i.imgur.com/GcfUOiV.png",
       "s1": "https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Total tv",
-      "e": "activo",
-      "g": "diverso",
-      "l": "https://i.imgur.com/FGCRer9.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/totaltvhd/chunks.m3u8",
-      "c": "Peliculas"
-    },
-    {
-      "n": "Gam tv",
-      "e": "activo",
-      "g": "Retro, aventura, diverso",
-      "l": "https://i.imgur.com/AGsXASp.png",
-      "s1": "https://v2.azulstream.com:8081/gamtv/gamtv/tracks-v1a1/mono.m3u8",
       "c": "Peliculas"
     },
     {
@@ -207,23 +143,6 @@
       "s1": "https://stream.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8",
       "c": "Anime",
       "li": 1
-    },
-    {
-      "n": "Adult Swim LA",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.ibb.co/k3hgRpj/logo-Adult-Swim.png",
-      "s1": "http://45.5.119.43:4000/play/a051",
-      "c": "Anime",
-      "li": 1
-    },
-    {
-      "n": "Etc tv",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/ufCeSOQ.png",
-      "s1": "http://45.181.122.46:8090/play/a00t",
-      "c": "Anime"
     },
      {
       "n": "Max Anime",
@@ -254,15 +173,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/fvggCwg.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210634/tracks-v1a1/mono.ts.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "tl+ santa ana HD",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/0a2XZMj.png",
-      "s1": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8",
+      "s1": "https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8",
       "c": "Anime"
     },
     {
@@ -270,7 +181,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.ibb.co/kYdb9nr/Logo-Buzz.png",
-      "s1": "https://live20.bozztv.com/akamaissh101/ssh101/canalbuzz2026/playlist.m3u8",
+      "s1": "https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8",
       "c": "Anime"
     },
     {
@@ -286,23 +197,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/KtioMXW.png",
-      "s1": "https://live20.bozztv.com/giatv/giatv-dball/dball/chunks.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "Anime Vision",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/N0ltIsI.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/dbsuperlat/chunks.m3u8?lb_backend_hint=7",
-      "c": "Anime"
-    },
-    {
-      "n": "Anime Vision Classics HD",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/IlZwuet.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210703/tracks-v1a1/mono.ts.m3u8",
+      "s1": "https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8",
       "c": "Anime"
     },
     {
@@ -310,7 +205,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/CXSTHmm.png",
-      "s1": "https://live20.bozztv.com/giatv/giatv-magicplus/magicplus/playlist.m3u8",
+      "s1": "https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8",
       "c": "Anime"
     },
     {
@@ -318,23 +213,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://static.wixstatic.com/media/3ebf2e_6c71f9a7aa66459ea6140c872c515467~mv2.png/v1/fill/w_135,h_66,al_c,q_85/usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20letras%203d.png",
-      "s1": "https://183.bozztv.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "Anime Station",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/TWFJFx2.png",
-      "s1": "https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "Zyoon TV",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/kcR0Q5U.png",
-      "s1": "https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/chunks.m3u8",
+      "s1": "https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8",
       "c": "Anime"
     },
     {
@@ -342,7 +221,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/JUz4bCj.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/gokupelis/chunks.m3u8",
+      "s1": "https://183.giatvcdn.com/giatvplayout7/giatv-210617/tracks-v1a1/mono.ts.m3u8",
       "c": "Anime"
     },
     {
@@ -366,7 +245,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/Mfpgx13.png",
-      "s1": "https://183.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8",
+      "s1": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8",
       "c": "Anime"
     },
     {
@@ -390,39 +269,7 @@
       "e": "activo",
       "g": "Animacion",
       "l": "https://i.imgur.com/lrYLU4H.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "Laika españa",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.ibb.co/nqkqsK8Y/Letras-de-Laika-Channel-Espa-a.png",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210634/tracks-v1a1/mono.ts.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "Energeek",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo.png",
-      "s1": "https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.ts.m3u8?WebM3UCL&token=D3m0M3UCL",
-      "c": "Anime"
-    },
-    {
-      "n": "Los Simpson ",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/iwrPJBU.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/chunks.m3u8",
-      "c": "Anime"
-    },
-    {
-      "n": "LMS",
-      "e": "activo",
-      "g": "Retro, aventura",
-      "l": "https://i.imgur.com/RUuoMlL.png",
-      "s1": "https://live20.bozztv.com/akamaissh101/ssh101/canallms/chunks.m3u8",
+      "s1": "https://janimotion.com/hls/janimotion/index.m3u8",
       "c": "Anime"
     },
     {
@@ -431,14 +278,6 @@
       "g": "Animacion",
       "l": "https://i.imgur.com/TtFDA3k.png",
       "s1": "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8",
-      "c": "Retro"
-    },
-    {
-      "n": "STV",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/mFHw43f.png",
-      "s1": "https://lstv.duckdns.org:449/hls/stv.m3u8",
       "c": "Retro"
     },
     {
@@ -458,14 +297,6 @@
       "c": "Retro"
     },
     {
-      "n": "DM kids",
-      "e": "activo",
-      "g": "Animacion",
-      "l": "https://i.imgur.com/4tho7PD.png",
-      "s1": "https://stream-us-east-1.getpublica.com/cl/260815d9vs111v79as73cj76l0/1920x1080_2550639_0_f.m3u8?i=1187_12967",
-      "c": "Anime"
-    },
-    {
       "n": "bombi tv",
       "e": "activo",
       "g": "Retro, aventura",
@@ -482,19 +313,11 @@
       "c": "Retro"
     },
     {
-      "n": "Terror tv",
-      "e": "activo",
-      "g": "Retro, terror",
-      "l": "https://www.vivalivetv.com/public/files/shows/0/1/3634-294x165-FFFFFF.jpg",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210370/tracks-v1a1/mono.ts.m3u8",
-      "c": "Retro"
-    },
-    {
       "n": "Cuentos de la cripta",
       "e": "activo",
       "g": "Retro, terror",
       "l": "https://static.wikia.nocookie.net/doblaje/images/6/65/Tales_from_the_Cryptkeeper.png/revision/latest/scale-to-width-down/1000?cb=20220819223114&path-prefix=es",
-      "s1": "https://live20.bozztv.com/giatvplayout7/giatv-210858/tracks-v1a1/mono.ts.m3u8",
+      "s1": "https://183.giatvcdn.com/giatvplayout7/giatv-210858/tracks-v1a1/mono.ts.m3u8",
       "c": "Retro"
     },
     {
@@ -506,27 +329,11 @@
       "c": "Retro"
     },
     {
-      "n": "Retrox Tv",
-      "e": "activo",
-      "g": "Retro, aventura",
-      "l": "https://i.imgur.com/CRRJd0R.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/retyroxtv/chunks.m3u8?lb_backend_hint=7",
-      "c": "Retro"
-    },
-    {
-      "n": "Retro x plus",
-      "e": "activo",
-      "g": "Retro, aventura, diverso",
-      "l": "https://i.imgur.com/UDaLiOh.png",
-      "s1": "https://lbgo.bozztv.com/ssh101/ssh101/retp/chunks.m3u8?lb_backend_hint=6",
-      "c": "Retro"
-    },
-    {
       "n": "Retro Tv Palmares",
       "e": "activo",
       "g": "Retro, aventura",
       "l": "https://i.imgur.com/jzRhrMX.png",
-      "s1": "https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8",
+      "s1": "https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/chunks.m3u8",
       "c": "Retro"
     },
     {
@@ -552,14 +359,6 @@
       "l": "https://i.imgur.com/7hzRkcs.png",
       "s1": "https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8",
       "c": "Retro"
-    },
-    {
-      "n": "Punto tv",
-      "e": "activo",
-      "g": "Retro, aventura, diverso",
-      "l": "https://ml15wa1cauur.i.optimole.com/w:150/h:150/q:mauto/rt:fill/g:ce/f:best/https://boliviapuntotv.com/wp-content/uploads/2026/06/45ff695a-2908-4daa-a034-4e173bacb75b.png",
-      "s1": "https://streaming.hostpannel.lat/hls/fc517baca1d452f22f56a2563f93f500/index.m3u8",
-      "c": "Variado"
     },
     {
       "n": "telelima",
@@ -590,7 +389,7 @@
       "e": "activo",
       "g": "Musica",
       "l": "https://kpoptv.htforum.net/wp-content/uploads/2024/11/logokpoptvplay.png",
-      "s1": "https://live20.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/chunks.m3u8",
+      "s1": "https://live.kpoptv.top/cdn/index.m3u8",
       "c": "Musica"
     },
     {
@@ -599,30 +398,6 @@
       "g": "Musica",
       "l": "https://i.imgur.com/MSfpdNk.png",
       "s1": "https://live.24hrkpop.com/hls/1/stream.m3u8?cachebust=03f7728c",
-      "c": "Musica"
-    },
-    {
-      "n": "New Kpop",
-      "e": "activo",
-      "g": "Musica",
-      "l": "https://i.imgur.com/LlYfZAe.png",
-      "s1": "https://newidco-newkid-1-eu.xiaomi.wurl.tv/4300.m3u8",
-      "c": "Musica"
-    },
-    {
-      "n": "TopLatino",
-      "e": "activo",
-      "g": "Musica",
-      "l": "https://toplatino.net/wp-content/uploads/2019/04/cropped-LogoTL-300-new-9.png",
-      "s1": "https://5cefcbf58ba2e.streamlock.net:543/webtltv/webtltv.stream/playlist.m3u8?wowzatokenstarttime=1778199361&wowzatokenendtime=1778200361&wowzatokenhash=TPN6SVvnKKzD-YP5MWeaB0lM3XwO9tqAb0L_X9c-XY8=",
-      "c": "Musica"
-    },
-    {
-      "n": "Hits mexicano",
-      "e": "activo",
-      "g": "Musica",
-      "l": "https://a.jsrdn.com/hls/23195/hits-mexicanos/logo_20250109_231027_70.png",
-      "s1": "https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/manifest/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp/7ad7548f-cc44-4a1b-9aff-34610417fe1b/4.m3u8",
       "c": "Musica"
     }
   ]
